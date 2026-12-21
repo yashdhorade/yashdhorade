@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 👋 Hi, I'm Yash Dhorade!<br><br>🎓 2026 B.E. Information Technology Graduate.<br><br>💻 Aspiring Software Developer passionate about building practical applications and solving real-world problems.<br><br>🌱 Currently strengthening my skills in Java, Python, Data Structures & Algorithms, Django, .NET and Full-Stack Development.<br><br>🤖 Interested in Artificial Intelligence, Machine Learning, Generative AI and Retrieval-Augmented Generation (RAG).<br><br>🔭 Worked on projects involving AI-powered applications, web development, recommendation systems and healthcare management.<br><br>💬 Ask me about Java, Python, SQL, Django, REST APIs and AI/ML.<br><br>🎯 Open to Software Developer, Python Developer and Full-Stack Developer opportunities.<br><br>📫 Let's connect and build something amazing!
 
 
